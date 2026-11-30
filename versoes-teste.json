@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.29",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.29/YDRA-Setup-1.0.29.exe",
-    "notas": "Textos da ferramenta revisados."
+    "versao": "1.0.30",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.30/YDRA-Setup-1.0.30.exe",
+    "notas": "campo Comando no editor: manda CONFIG, #YDRA STATUS, #YDRA MANUTENCAO etc. pelo console"
   },
   "firmware": {
     "versao": "1.1.11",
