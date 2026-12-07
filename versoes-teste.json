@@ -5,10 +5,10 @@
     "notas": "Placa 1.2: acelerometro/giroscopio e terminacao de 120 ohms na aba Hardware; aviso na placa 1.1; ydra.imu() no catalogo; Monitor mostra acel/giro"
   },
   "firmware": {
-    "versao": "1.1.11",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.1.11/firmware.bin",
-    "sha256": "12b7b80da18ca51e8ebe10f12118cb49062d2eb71e74211a40792e0f03236fa6",
-    "tamanho": 1429504,
-    "notas": "Mensagens do console revisadas."
+    "versao": "1.2.0",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.2.0/firmware.bin",
+    "sha256": "a84c4828750d2da80619271dc5246a9638f0fbb0b4933b160348b169345eee33",
+    "tamanho": 1462272,
+    "notas": "Placa 1.2: detecta a placa pelo acelerometro, ydra.imu(), terminacao 120R por software (can_term), divisor do ADC 19/23 automatico; roda na 1.1 so avisando"
   }
 }
