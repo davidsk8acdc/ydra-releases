@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.30",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.30/YDRA-Setup-1.0.30.exe",
-    "notas": "campo Comando no editor: manda CONFIG, #YDRA STATUS, #YDRA MANUTENCAO etc. pelo console"
+    "versao": "1.0.31",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.31/YDRA-Setup-1.0.31.exe",
+    "notas": "Placa 1.2: acelerometro/giroscopio e terminacao de 120 ohms na aba Hardware; aviso na placa 1.1; ydra.imu() no catalogo; Monitor mostra acel/giro"
   },
   "firmware": {
     "versao": "1.1.11",
