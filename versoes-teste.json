@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.32",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.32/YDRA-Setup-1.0.32.exe",
-    "notas": "Aba Acelerometro: placa 1.2 em 3D (arame), graficos de aceleracao, rotacao e vibracao; botao que carrega o script de teste. Mais o da 1.0.31 (terminacao 120R, imu, aviso na placa 1.1)"
+    "versao": "1.0.33",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.33/YDRA-Setup-1.0.33.exe",
+    "notas": "Checagem de atualizacao: se a API do GitHub negar (limite de 60 pedidos/hora por IP), le pelo raw em vez de ficar calada. Mais o da 1.0.32 (aba Acelerometro) e 1.0.31 (placa 1.2)"
   },
   "firmware": {
     "versao": "1.2.0",
