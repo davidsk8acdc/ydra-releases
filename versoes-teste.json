@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.33",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.33/YDRA-Setup-1.0.33.exe",
-    "notas": "Checagem de atualizacao: se a API do GitHub negar (limite de 60 pedidos/hora por IP), le pelo raw em vez de ficar calada. Mais o da 1.0.32 (aba Acelerometro) e 1.0.31 (placa 1.2)"
+    "versao": "1.0.34",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.34/YDRA-Setup-1.0.34.exe",
+    "notas": "Diagnostico CAN: botao Gravar log grava a rede inteira num CSV (Time;CAN;ID;Mensagem, igual ao gravador de campo e ao replay do CanLab). Mais o da 1.0.33 (checagem de atualizacao pelo raw) e 1.0.32 (aba Acelerometro)"
   },
   "firmware": {
     "versao": "1.2.0",
