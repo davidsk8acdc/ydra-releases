@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.37",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.37/YDRA-Setup-1.0.37.exe",
-    "notas": "Diagnostico CAN: bytes escolhidos, regua de bits e grafico presos no pe da tabela (em janela baixa saiam da tela)"
+    "versao": "1.0.38",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.38/YDRA-Setup-1.0.38.exe",
+    "notas": "Diagnostico CAN: grafico em cima de cada byte (ultimos 60 quadros) e tracado unico do campo escolhido, com bits e conta"
   },
   "firmware": {
     "versao": "1.2.1",
