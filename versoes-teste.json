@@ -5,10 +5,10 @@
     "notas": "Diagnostico CAN: botao Gravar log grava a rede inteira num CSV (Time;CAN;ID;Mensagem, igual ao gravador de campo e ao replay do CanLab). Mais o da 1.0.33 (checagem de atualizacao pelo raw) e 1.0.32 (aba Acelerometro)"
   },
   "firmware": {
-    "versao": "1.2.0",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.2.0/firmware.bin",
-    "sha256": "a84c4828750d2da80619271dc5246a9638f0fbb0b4933b160348b169345eee33",
-    "tamanho": 1462272,
-    "notas": "Placa 1.2: detecta a placa pelo acelerometro, ydra.imu(), terminacao 120R por software (can_term), divisor do ADC 19/23 automatico; roda na 1.1 so avisando"
+    "versao": "1.2.1",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.2.1/firmware.bin",
+    "sha256": "9892a3733af83beb8428eaf62eaf7824358f49763eb8494b73c2e37dd95ed7c7",
+    "tamanho": 1466368,
+    "notas": "Sniffer vira gravadora dedicada e desliga sozinho se a ferramenta fechar; sinal por bit e meio byte; CAN com velocidade e modo na hora; comando TX"
   }
 }
