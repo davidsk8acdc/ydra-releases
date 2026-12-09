@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.35",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.35/YDRA-Setup-1.0.35.exe",
-    "notas": "Log do CAN com hora da placa e botoes Gravar/Parar separados, tela leve na rede cheia; velocidade e modo do CAN na aba Diagnostico; faixa Enviar com pedido de DID e de PGN; sinal por bit e meio byte"
+    "versao": "1.0.36",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.36/YDRA-Setup-1.0.36.exe",
+    "notas": "Diagnostico CAN: regua de bits (isola meio byte ou um bit e leva pra biblioteca) e grafico do valor escolhido nos ultimos 30 s"
   },
   "firmware": {
     "versao": "1.2.1",
