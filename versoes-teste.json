@@ -5,11 +5,11 @@
     "notas": "Sinais de veiculo vem da placa (precisa do firmware 1.4.0)"
   },
   "firmware": {
-    "versao": "1.3.0",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.3.0/firmware.bin",
-    "sha256": "fd641793f5f9b52a11e5c2d1033a6eb558df4ed3d7b32d8b1a5f335526ea86e5",
-    "tamanho": 1486848,
-    "notas": "Tarefas no script (ydra.tarefa, ydra.esperar), mais memÃ³ria para o script, envio novo pela RS232 e lista de cartÃµes."
+    "versao": "1.4.0",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.0/firmware.bin",
+    "sha256": "7367fab14eeed22111b3f764211b9a3d38ee9bf96ba684b576225c15c5799a8a",
+    "tamanho": 1511472,
+    "notas": "Escolhe o veiculo sozinho pelo CAN e recebe pacotes de correcao das bibliotecas de veiculos."
   },
   "correcoes": [
     {
