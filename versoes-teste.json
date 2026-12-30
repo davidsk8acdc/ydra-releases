@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.39",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.39/YDRA-Setup-1.0.39.exe",
-    "notas": "Sinais de veiculo vem da placa (precisa do firmware 1.4.0)"
+    "versao": "1.0.40",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.40/YDRA-Setup-1.0.40.exe",
+    "notas": "Pacotes de correcao das bibliotecas de veiculos e veiculo automatico."
   },
   "firmware": {
     "versao": "1.4.0",
