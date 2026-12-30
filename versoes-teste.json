@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.41",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.41/YDRA-Setup-1.0.41.exe",
-    "notas": "Pergunta para atualizar o firmware ao conectar, perfil volta a gravar, sniffer para ao sair da aba."
+    "versao": "1.0.42",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.42/YDRA-Setup-1.0.42.exe",
+    "notas": "Botao Verificar compatibilidade na aba Diagnostico CAN."
   },
   "firmware": {
     "versao": "1.4.2",
