@@ -5,11 +5,11 @@
     "notas": "BLE: barra enquanto procura e conecta; aviso claro quando a placa nao aparece."
   },
   "firmware": {
-    "versao": "1.4.2",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.2/firmware.bin",
-    "sha256": "0eea077dca2fd2418723bffd802b507f889b2430a483a65854475ca1e9fc2295",
+    "versao": "1.4.3",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.3/firmware.bin",
+    "sha256": "c55de7f9a683a497ca3d62179c1c0031f3815f371c94690e865a84d37b87ff3b",
     "tamanho": 1507376,
-    "notas": "Verificar compatibilidade de biblioteca pelo botao; a placa nao troca de biblioteca sozinha."
+    "notas": "Corrige a leitura dos ajustes da 1.4.2. Verificar compatibilidade pelo botao; a placa nao troca de biblioteca sozinha."
   },
   "correcoes": [
     {
