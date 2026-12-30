@@ -25,6 +25,13 @@
       "sha256": "c03f0abb5a54803bb403389c8340e1af11ab2583fbf8710a5d7d74ff16fb51a9",
       "nomes_url": "https://raw.githubusercontent.com/davidsk8acdc/ydra-releases/main/livro/cor_2026123017.json",
       "nomes_sha256": "d12f9d8f1fa9aa41a1922800c333bb953a7f08bc73dab815d5511f54986c7b37"
+    },
+    {
+      "versao": 2026123018,
+      "url": "https://raw.githubusercontent.com/davidsk8acdc/ydra-releases/main/livro/cor_2026123018.ydl",
+      "sha256": "f40b2952f3885c017b8819f4480d59983262f62b23ef0285e21ba19ce4a4556f",
+      "nomes_url": "https://raw.githubusercontent.com/davidsk8acdc/ydra-releases/main/livro/cor_2026123018.json",
+      "nomes_sha256": "7332d313b08da2e62bbac59a94a47113fc34cccb4e38f7ec4914e00075e71826"
     }
   ]
 }
