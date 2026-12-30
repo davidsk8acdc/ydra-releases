@@ -10,5 +10,14 @@
     "sha256": "fd641793f5f9b52a11e5c2d1033a6eb558df4ed3d7b32d8b1a5f335526ea86e5",
     "tamanho": 1486848,
     "notas": "Tarefas no script (ydra.tarefa, ydra.esperar), mais memÃ³ria para o script, envio novo pela RS232 e lista de cartÃµes."
-  }
+  },
+  "correcoes": [
+    {
+      "versao": 2026123008,
+      "url": "https://raw.githubusercontent.com/davidsk8acdc/ydra-releases/main/livro/cor_2026123008.ydl",
+      "sha256": "9a467c3796da1fc52f93d94096e86878f19d0eb7ab791a3a8c410a8190c4e17a",
+      "nomes_url": "https://raw.githubusercontent.com/davidsk8acdc/ydra-releases/main/livro/cor_2026123008.json",
+      "nomes_sha256": "b2f70ce8a04b52f9b6a88752411f144faa78c7ed762b5f0bb8e4d9ff6506328c"
+    }
+  ]
 }
