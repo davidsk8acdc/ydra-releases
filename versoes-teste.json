@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.43",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.43/YDRA-Setup-1.0.43.exe",
-    "notas": "BLE: barra enquanto procura e conecta; aviso claro quando a placa nao aparece."
+    "versao": "1.0.44",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.44/YDRA-Setup-1.0.44.exe",
+    "notas": "Terminal mais limpo: sem as mensagens internas do chip."
   },
   "firmware": {
     "versao": "1.4.3",
