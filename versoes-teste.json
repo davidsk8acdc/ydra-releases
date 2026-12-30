@@ -5,11 +5,11 @@
     "notas": "Pergunta para atualizar o firmware ao conectar, perfil volta a gravar, sniffer para ao sair da aba."
   },
   "firmware": {
-    "versao": "1.4.1",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.1/firmware.bin",
-    "sha256": "75fdd720e78a4d1320d22e76f603d10537bea7dd1c9ee0d187154aeaee359166",
-    "tamanho": 1511472,
-    "notas": "Escolhe o veiculo sozinho pelo CAN e recebe pacotes de correcao das bibliotecas de veiculos."
+    "versao": "1.4.2",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.2/firmware.bin",
+    "sha256": "0eea077dca2fd2418723bffd802b507f889b2430a483a65854475ca1e9fc2295",
+    "tamanho": 1507376,
+    "notas": "Verificar compatibilidade de biblioteca pelo botao; a placa nao troca de biblioteca sozinha."
   },
   "correcoes": [
     {
