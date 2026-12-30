@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.42",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.42/YDRA-Setup-1.0.42.exe",
-    "notas": "Botao Verificar compatibilidade na aba Diagnostico CAN."
+    "versao": "1.0.43",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.43/YDRA-Setup-1.0.43.exe",
+    "notas": "BLE: barra enquanto procura e conecta; aviso claro quando a placa nao aparece."
   },
   "firmware": {
     "versao": "1.4.2",
