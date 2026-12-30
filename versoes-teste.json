@@ -1,8 +1,8 @@
 {
   "ferramenta": {
-    "versao": "1.0.44",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.0.44/YDRA-Setup-1.0.44.exe",
-    "notas": "Terminal mais limpo: sem as mensagens internas do chip."
+    "versao": "1.1.0",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/ferramenta-1.1.0/YDRA-Setup-1.1.0.exe",
+    "notas": "Admin sem senha: arquivo de chave do admin; J1939 Padrao nas bibliotecas de veiculos"
   },
   "firmware": {
     "versao": "1.4.3",
