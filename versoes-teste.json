@@ -5,9 +5,9 @@
     "notas": "Pacotes de correcao das bibliotecas de veiculos e veiculo automatico."
   },
   "firmware": {
-    "versao": "1.4.0",
-    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.0/firmware.bin",
-    "sha256": "7367fab14eeed22111b3f764211b9a3d38ee9bf96ba684b576225c15c5799a8a",
+    "versao": "1.4.1",
+    "url": "https://github.com/davidsk8acdc/ydra-releases/releases/download/firmware-1.4.1/firmware.bin",
+    "sha256": "75fdd720e78a4d1320d22e76f603d10537bea7dd1c9ee0d187154aeaee359166",
     "tamanho": 1511472,
     "notas": "Escolhe o veiculo sozinho pelo CAN e recebe pacotes de correcao das bibliotecas de veiculos."
   },
